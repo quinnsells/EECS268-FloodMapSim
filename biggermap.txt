@@ -1,0 +1,14 @@
+1 2
+2000
+HHHHHHHHHH
+      H HH
+HHH H  H H
+    HHH  H
+HH H  HH H
+HH  HH H H
+HH HH HH H
+H  HH HH H
+H HHHHHH H
+H    HH HH
+HHHHHHHHHH
+H     H  H
